@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>حجز استشارة | مكتب الميزان للمحاماة</title>
+<meta name="description" content="احجز استشارة قانونية 30 دقيقة، حضورياً أو عن بعد. اكتب موضوع الاستشارة ورقم هاتفك ونؤكد الموعد.">
+<meta name="theme-color" content="#0F2A26">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='6' fill='%230F2A26'/%3E%3Cg fill='none' stroke='%23DCC189' stroke-width='1.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 5v13M7 18h10M12 7.5 6.5 9.2m5.5-1.7 5.5 1.7M6.5 9.2 4.7 13h3.6zM17.5 9.2 15.7 13h3.6z'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">تخطي إلى المحتوى</a>
+<div class="demo-bar">نموذج تصميم تجريبي أُعد كنموذج عمل. <span>الأسماء والأرقام والبيانات توضيحية.</span></div>
+
+<header class="site-header">
+  <div class="wrap header-in">
+    <a class="brand" href="index.html" aria-label="مكتب الميزان، الصفحة الرئيسية">
+      <span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 4v15M7.5 19h9M12 7 6.2 8.9M12 7l5.8 1.9M6.2 8.9 4.3 13.2h3.8zM17.8 8.9l-1.9 4.3h3.8z"/></svg></span>
+      <span class="brand-txt"><strong>مكتب الميزان</strong><small>للمحاماة والاستشارات القانونية</small></span>
+    </a>
+    <nav class="nav" aria-label="القائمة الرئيسية">
+      <a href="index.html">الرئيسية</a>
+      <a href="practice.html">مجالات العمل</a>
+      <a href="team.html">الفريق</a>
+      <a href="booking.html" aria-current="page">حجز استشارة</a>
+      <a class="btn btn-gold" href="#booking-form">احجز الآن</a>
+    </nav>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="mnav" aria-label="فتح القائمة"><span></span></button>
+  </div>
+  <div class="mobile-nav" id="mnav">
+    <div class="wrap">
+      <a href="index.html">الرئيسية</a>
+      <a href="practice.html">مجالات العمل</a>
+      <a href="team.html">الفريق</a>
+      <a href="booking.html">حجز استشارة</a>
+      <a class="btn btn-primary" href="#booking-form">احجز استشارة</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="page-head">
+    <div class="wrap">
+      <span class="kicker">حجز استشارة</span>
+      <h1>احجز استشارة 30 دقيقة</h1>
+      <p>اكتب ملخصاً قصيراً لموضوعك ورقم هاتفك. نراجع الطلب ونؤكد الموعد هاتفياً أو على واتساب في يوم العمل نفسه.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="booking-form" style="padding-top:0">
+    <div class="wrap form-shell">
+
+      <div class="form-card reveal">
+        <form id="consult-form" novalidate>
+          <div class="field" id="f-name">
+            <label for="name">الاسم بالكامل</label>
+            <input type="text" id="name" name="name" autocomplete="name" placeholder="مثال: محمد إبراهيم علي" required>
+            <p class="err" id="e-name">اكتب الاسم بالكامل، ثلاثة أحرف على الأقل.</p>
+          </div>
+
+          <div class="field" id="f-phone">
+            <label for="phone">رقم الموبايل <span class="hint">(للتأكيد فقط)</span></label>
+            <input type="tel" id="phone" name="phone" inputmode="tel" autocomplete="tel" dir="ltr" placeholder="01xxxxxxxxx" required>
+            <p class="err" id="e-phone">رقم غير صحيح. اكتب رقماً مصرياً من 11 خانة يبدأ بـ 010 أو 011 أو 012 أو 015.</p>
+          </div>
+
+          <div class="field" id="f-subject">
+            <label for="subject">موضوع الاستشارة</label>
+            <select id="subject" name="subject" required>
+              <option value="">اختر الموضوع</option>
+              <option>الشركات والأعمال</option>
+              <option>العقارات والإيجارات</option>
+              <option>الأحوال الشخصية والأسرة</option>
+              <option>القانون الجنائي</option>
+              <option>قانون العمل</option>
+              <option>التحكيم والمنازعات</option>
+              <option>موضوع آخر</option>
+            </select>
+            <p class="err" id="e-subject">اختر موضوع الاستشارة من القائمة.</p>
+          </div>
+
+          <div class="field" id="f-message">
+            <label for="message">ملخص الموضوع <span class="hint">(بدون تفاصيل حساسة)</span></label>
+            <textarea id="message" name="message" placeholder="اكتب في سطرين أو ثلاثة: ما حدث، ومتى، وما تريد أن تعرفه." required></textarea>
+            <p class="err" id="e-message">اكتب 20 حرفاً على الأقل حتى نفهم الموضوع قبل المكالمة.</p>
+          </div>
+
+          <div class="form-foot">
+            <button class="btn btn-primary" type="submit">إرسال طلب الاستشارة</button>
+            <p class="note">بإرسال الطلب أنت توافق على أن يتواصل معك المكتب لتأكيد الموعد. لا تُرسل مستندات قبل تأكيد الموعد.</p>
+          </div>
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+
+        <div class="success" id="success" role="status" aria-live="polite">
+          <div class="success-top">
+            <span class="tick" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 6.5"/></svg></span>
+            <div>
+              <h2>تم استلام طلبك</h2>
+              <p>سيتواصل معك المكتب على الرقم الذي كتبته لتأكيد الموعد. هذا هو ملخص ما أرسلته:</p>
+            </div>
+          </div>
+          <dl class="summary">
+            <div><dt>رقم الطلب</dt><dd><span class="ref" id="ref">—</span></dd></div>
+            <div><dt>الاسم</dt><dd id="s-name">—</dd></div>
+            <div><dt>الموضوع</dt><dd id="s-subject">—</dd></div>
+            <div><dt>الهاتف</dt><dd id="s-phone" dir="ltr">—</dd></div>
+          </dl>
+          <div class="success-actions">
+            <a class="btn btn-gold" id="wa-link" href="#" target="_blank" rel="noopener">إرسال التفاصيل على واتساب المكتب</a>
+            <button class="btn btn-ghost" type="button" id="again">إرسال طلب آخر</button>
+          </div>
+          <p class="wa-note">زر واتساب يفتح محادثة مع رقم المكتب ومعها نص الطلب جاهز للإرسال، مفيد لو أردت إرفاق صورة من مستند.</p>
+        </div>
+      </div>
+
+      <aside class="reveal">
+        <div class="info" style="margin-bottom:1rem">
+          <h3>مواعيد العمل</h3>
+          <ul class="hours">
+            <li><span>السبت - الخميس</span><span>10:00 - 18:00</span></li>
+            <li><span>الجمعة</span><span>مغلق</span></li>
+          </ul>
+          <p style="font-size:.82rem;color:var(--muted);margin-top:.8rem">الاستشارة عن بعد متاحة في نفس المواعيد عبر مكالمة هاتفية أو فيديو.</p>
+        </div>
+        <div class="info">
+          <h3>قبل الموعد</h3>
+          <ul class="about-list" style="margin-top:0">
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5"/></svg><span>جهّز المستندات المتاحة: العقود، المحاضر، الإخطارات.</span></li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5"/></svg><span>اكتب ترتيب الأحداث والتواريخ المهمة.</span></li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5"/></svg><span>حدد سؤالك الأساسي: ماذا تريد أن يحدث؟</span></li>
+          </ul>
+          <p style="font-size:.8rem;color:var(--muted);margin-top:.9rem">العنوان: ١٢ شارع الجمهورية، وسط البلد، القاهرة.</p>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section class="sec" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="eyebrow">أسئلة متكررة</p>
+        <h2>قبل ما تحجز</h2>
+      </div>
+      <div class="faq reveal">
+        <details><summary>هل الاستشارة سرية؟</summary><p>نعم. كل ما يُطرح في الاستشارة يبقى بين المكتب والعميل، ولا يُشارك مع أي طرف آخر دون موافقتك.</p></details>
+        <details><summary>كم مدة الاستشارة وما تكلفتها؟</summary><p>الجلسة 30 دقيقة. قيمة الاستشارة تُعلن لك عند تأكيد الموعد وقبل الحضور، وتُحسب منفصلة عن أتعاب أي إجراء قضائي لاحق.</p></details>
+        <details><summary>هل يمكن إرسال المستندات قبل الموعد؟</summary><p>الأفضل قراءة الأوراق قبل الجلسة. بعد تأكيد الموعد نرسل لك طريقة آمنة لإرسال نسخ من المستندات، ولا تُرسل أي أوراق قبل التأكيد.</p></details>
+        <details><summary>لا أعرف تحت أي موضوع يقع ملفي، ماذا أفعل؟</summary><p>اختر «موضوع آخر» واكتب ملخصاً قصيراً. سنوجّه الملف للمحامي المسؤول، وإن كان خارج اختصاص المكتب نخبرك بذلك.</p></details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="index.html" style="margin-bottom:.9rem">
+          <span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 4v15M7.5 19h9M12 7 6.2 8.9M12 7l5.8 1.9M6.2 8.9 4.3 13.2h3.8zM17.8 8.9l-1.9 4.3h3.8z"/></svg></span>
+          <span class="brand-txt"><strong>مكتب الميزان</strong><small>للمحاماة والاستشارات القانونية</small></span>
+        </a>
+        <p>مكتب محاماة واستشارات قانونية في القاهرة. نعمل على ملفات الأفراد والشركات بخطة واضحة وأتعاب معلنة.</p>
+      </div>
+      <div>
+        <h4>الصفحات</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">الرئيسية</a></li>
+          <li><a href="practice.html">مجالات العمل</a></li>
+          <li><a href="team.html">الفريق</a></li>
+          <li><a href="booking.html">حجز استشارة</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>تواصل</h4>
+        <ul class="footer-links">
+          <li>١٢ شارع الجمهورية، وسط البلد، القاهرة</li>
+          <li><a href="tel:+201000000000" dir="ltr">0100 000 0000</a></li>
+          <li>السبت إلى الخميس، 10 صباحاً - 6 مساءً</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-note">
+      <span><strong>ملاحظة:</strong> هذا الموقع نموذج تصميم تجريبي أُعد كنموذج عمل لعرضه على العملاء. الأسماء والأرقام والعناوين والبيانات الواردة فيه توضيحية، ولا يمثل مكتب محاماة حقيقي.</span>
+      <span>© <span id="year">2026</span> مكتب الميزان. جميع الحقوق محفوظة.</span>
+    </div>
+  </div>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
