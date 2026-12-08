@@ -6,6 +6,14 @@
 <title>حجز استشارة | مكتب الميزان للمحاماة</title>
 <meta name="description" content="احجز استشارة قانونية 30 دقيقة، حضورياً أو عن بعد. اكتب موضوع الاستشارة ورقم هاتفك ونؤكد الموعد.">
 <meta name="theme-color" content="#0F2A26">
+<link rel="canonical" href="https://magdykyrillos727-create.github.io/law-office/booking.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="مكتب الميزان للمحاماة والاستشارات القانونية">
+<meta property="og:locale" content="ar_EG">
+<meta property="og:title" content="حجز استشارة | مكتب الميزان للمحاماة">
+<meta property="og:description" content="اختر التاريخ والوقت المناسبين واحجز استشارة قانونية 30 دقيقة، حضورياً أو عن بعد.">
+<meta property="og:url" content="https://magdykyrillos727-create.github.io/law-office/booking.html">
+<meta name="twitter:card" content="summary">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='6' fill='%230F2A26'/%3E%3Cg fill='none' stroke='%23DCC189' stroke-width='1.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 5v13M7 18h10M12 7.5 6.5 9.2m5.5-1.7 5.5 1.7M6.5 9.2 4.7 13h3.6zM17.5 9.2 15.7 13h3.6z'/%3E%3C/g%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -83,6 +91,22 @@
             <p class="err" id="e-subject">اختر موضوع الاستشارة من القائمة.</p>
           </div>
 
+          <div class="field-row">
+            <div class="field" id="f-date">
+              <label for="date">التاريخ المفضل</label>
+              <input type="date" id="date" name="date" required>
+              <p class="err" id="e-date">اختر تاريخاً من اليوم وحتى 60 يوماً، من السبت إلى الخميس.</p>
+            </div>
+            <div class="field" id="f-time">
+              <label for="time">الوقت المفضل</label>
+              <select id="time" name="time" required>
+                <option value="">اختر الوقت</option>
+              </select>
+              <p class="err" id="e-time">اختر وقتاً بين 10:00 و17:30 بتوقيت القاهرة.</p>
+            </div>
+          </div>
+          <p class="field-note">المواعيد من السبت إلى الخميس، 10:00 إلى 18:00 بتوقيت القاهرة. الجمعة إجازة، والموعد يُعتمد بعد تأكيد المكتب.</p>
+
           <div class="field" id="f-message">
             <label for="message">ملخص الموضوع <span class="hint">(بدون تفاصيل حساسة)</span></label>
             <textarea id="message" name="message" placeholder="اكتب في سطرين أو ثلاثة: ما حدث، ومتى، وما تريد أن تعرفه." required></textarea>
@@ -109,6 +133,7 @@
             <div><dt>الاسم</dt><dd id="s-name">—</dd></div>
             <div><dt>الموضوع</dt><dd id="s-subject">—</dd></div>
             <div><dt>الهاتف</dt><dd id="s-phone" dir="ltr">—</dd></div>
+            <div><dt>الموعد المطلوب</dt><dd id="s-slot">—</dd></div>
           </dl>
           <div class="success-actions">
             <a class="btn btn-gold" id="wa-link" href="#" target="_blank" rel="noopener">إرسال التفاصيل على واتساب المكتب</a>
@@ -148,6 +173,7 @@
       </div>
       <div class="faq reveal">
         <details><summary>هل الاستشارة سرية؟</summary><p>نعم. كل ما يُطرح في الاستشارة يبقى بين المكتب والعميل، ولا يُشارك مع أي طرف آخر دون موافقتك.</p></details>
+        <details><summary>هل أختار الموعد بنفسي؟</summary><p>نعم. تختار التاريخ والوقت من صفحة الحجز داخل مواعيد العمل (السبت إلى الخميس، 10:00 إلى 18:00، والجمعة إجازة). الطلب يُسجل بالموعد المطلوب، ويؤكده المكتب هاتفياً أو على واتساب في حال كان الموعد محجوزاً.</p></details>
         <details><summary>كم مدة الاستشارة وما تكلفتها؟</summary><p>الجلسة 30 دقيقة. قيمة الاستشارة تُعلن لك عند تأكيد الموعد وقبل الحضور، وتُحسب منفصلة عن أتعاب أي إجراء قضائي لاحق.</p></details>
         <details><summary>هل يمكن إرسال المستندات قبل الموعد؟</summary><p>الأفضل قراءة الأوراق قبل الجلسة. بعد تأكيد الموعد نرسل لك طريقة آمنة لإرسال نسخ من المستندات، ولا تُرسل أي أوراق قبل التأكيد.</p></details>
         <details><summary>لا أعرف تحت أي موضوع يقع ملفي، ماذا أفعل؟</summary><p>اختر «موضوع آخر» واكتب ملخصاً قصيراً. سنوجّه الملف للمحامي المسؤول، وإن كان خارج اختصاص المكتب نخبرك بذلك.</p></details>
